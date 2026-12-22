@@ -103,6 +103,6 @@ public class WizardsTest extends AbstractSwtBotTest {
         checkMigrationScript("diff_wizard_result");
 
         BOT.shell(Messages.diffWizard_Diff).activate();
-        BOT.button("Finish").click();
+        BOT.button(Messages.DiffWizard_generate_close).click();
     }
 }

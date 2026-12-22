@@ -150,7 +150,8 @@ public final class DiffWizard extends Wizard implements IPageChangingListener {
 
     @Override
     public boolean performFinish() {
-        return true;
+        generateScript();
+        return false;
     }
 
     public boolean generateScript() {
@@ -446,7 +447,7 @@ final class PagePartial extends WizardPage {
 
         Composite btnContainer = new Composite(container, SWT.NONE);
         btnContainer.setLayoutData(new GridData(SWT.END, SWT.CENTER, true, false, 2, 1));
-        GridLayout btnLayout = new GridLayout(2, false);
+        GridLayout btnLayout = new GridLayout(1, false);
         btnLayout.marginWidth = 0;
         btnLayout.marginHeight = 0;
         btnContainer.setLayout(btnLayout);
@@ -454,10 +455,6 @@ final class PagePartial extends WizardPage {
         Button btnSwap = new Button(btnContainer, SWT.PUSH);
         btnSwap.setText(Messages.DiffWizard_swap_sides);
         btnSwap.addSelectionListener(SelectionListener.widgetSelectedAdapter(e -> wizard.swapDbSides()));
-
-        Button btnGenerate = new Button(btnContainer, SWT.PUSH);
-        btnGenerate.setText(Messages.DiffWizard_generate_script);
-        btnGenerate.addSelectionListener(SelectionListener.widgetSelectedAdapter(e -> wizard.generateScript()));
 
         setControl(container);
     }

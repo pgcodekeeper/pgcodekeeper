@@ -21,11 +21,12 @@ import org.eclipse.ui.PlatformUI;
 
 import ru.taximaxim.codekeeper.ui.Activator;
 import ru.taximaxim.codekeeper.ui.pgdbproject.DiffWizard;
+import ru.taximaxim.codekeeper.ui.pgdbproject.DiffWizardDialog;
 
 public class NewDiffProjectAction {
 
     public NewDiffProjectAction() {
-        WizardDialog dialog = new WizardDialog(
+        WizardDialog dialog = new DiffWizardDialog(
                 PlatformUI.getWorkbench().getActiveWorkbenchWindow().getShell(),
                 new DiffWizard(null, Activator.getDefault().getPreferenceStore()));
         dialog.setShellStyle(dialog.getShellStyle() & ~SWT.PRIMARY_MODAL & ~SWT.APPLICATION_MODAL);

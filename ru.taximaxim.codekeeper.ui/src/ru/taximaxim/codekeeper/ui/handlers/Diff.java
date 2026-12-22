@@ -29,6 +29,7 @@ import ru.taximaxim.codekeeper.ui.Activator;
 import ru.taximaxim.codekeeper.ui.Log;
 import ru.taximaxim.codekeeper.ui.localizations.Messages;
 import ru.taximaxim.codekeeper.ui.pgdbproject.DiffWizard;
+import ru.taximaxim.codekeeper.ui.pgdbproject.DiffWizardDialog;
 import ru.taximaxim.codekeeper.ui.pgdbproject.PgDbProject;
 
 public class Diff extends AbstractHandler {
@@ -41,7 +42,7 @@ public class Diff extends AbstractHandler {
         IPreferenceStore prefStore = Activator.getDefault().getPreferenceStore();
         Log.log(Log.LOG_DEBUG, Messages.Diff_diff_debug);
 
-        WizardDialog dialog = new WizardDialog(
+        WizardDialog dialog = new DiffWizardDialog(
                 shell, new DiffWizard(proj, prefStore));
         dialog.setShellStyle(dialog.getShellStyle() & ~SWT.PRIMARY_MODAL & ~SWT.APPLICATION_MODAL);
         dialog.open();
