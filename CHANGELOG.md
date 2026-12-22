@@ -11,9 +11,18 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Changed
 
+### Fixed
+
+## [15.7.0] - 2026-12-22
+
+### Changed
+
+- Changed code generation for arguments and return types of functions and procedures in PostgreSQL. 
 - Renamed buttons in `Diff wizard`.
 
 ### Fixed
+
+- Fixed an error when loading a schema file.
 
 ## [15.6.1] - 2026-11-26
 
@@ -2628,7 +2637,8 @@ We increment major version in this release due to decision to shift our developm
 
 - ORDER BY parsing has been added to the aggregate functions.
 
-[Unreleased]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.6.1...HEAD
+[Unreleased]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.7.0...HEAD
+[15.7.0]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.6.1...v15.7.0
 [15.6.1]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.6.0...v15.6.1
 [15.6.0]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.5.0...v15.6.0
 [15.5.0]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.4.0...v15.5.0
