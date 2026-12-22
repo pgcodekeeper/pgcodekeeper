@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Changed
 
+- Renamed buttons in `Diff wizard`.
+
 ### Fixed
 
 ## [15.6.1] - 2026-11-26

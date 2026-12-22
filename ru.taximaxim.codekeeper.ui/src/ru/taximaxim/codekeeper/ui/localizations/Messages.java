@@ -569,6 +569,8 @@ public final class Messages extends NLS {
 
     public static String DiffWizard_generate_script;
 
+    public static String DiffWizard_generate_close;
+
     public static String Diff_diff_debug;
 
     public static String Differ_diff;
