@@ -2638,7 +2638,7 @@
 - Добавлен парсинг ORDER BY для агрегатных функции.
 
 [Новое]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.7.0...HEAD
-[15.7.1]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.6.1...v15.7.0
+[15.7.0]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.6.1...v15.7.0
 [15.6.1]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.6.0...v15.6.1
 [15.6.0]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.5.0...v15.6.0
 [15.5.0]: https://github.com/pgcodekeeper/pgcodekeeper/compare/v15.4.0...v15.5.0
